@@ -1,0 +1,8 @@
+.env
+.agents/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+faiss_index/
+.streamlit/secrets.toml
